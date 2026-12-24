@@ -1555,10 +1555,10 @@
     "@types/trusted-types" "2.0.7"
     serwist "9.6.0"
 
-"@socialgouv/matomo-next@^1.14.2":
-  version "1.14.2"
-  resolved "https://registry.yarnpkg.com/@socialgouv/matomo-next/-/matomo-next-1.14.2.tgz#d35c6ede79308682a30d34b596c986013c4298cb"
-  integrity sha512-K7blGIQdkV9+ihxxtR/ABxeMsTTet/MiIluPW7BMkBBmoTOhWKzIfxzjc1MrLvZHC5aInCLeuNdW8hRMi4jkog==
+"@socialgouv/matomo-next@^1.15.1":
+  version "1.15.1"
+  resolved "https://registry.yarnpkg.com/@socialgouv/matomo-next/-/matomo-next-1.15.1.tgz#28ccf4a1adc49fbb6b60152cbd0e95f3e6a09593"
+  integrity sha512-bbVXNV+rq0nK2DXPcnGGJITGWFwHKG1pZ12BUhBiW/wn/d58IWjKKAh4KlFtwVT9RpD4bzlh7Bg1X1LjsAKAfA==
 
 "@swc-jotai/react-refresh@^0.2.0":
   version "0.2.0"
